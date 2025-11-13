@@ -44,7 +44,7 @@ Do wygodnej gry na serwerze Minecraft Hex:Abyss zostały przygotowane dwie odmia
        width="902" height="362" />
 </p>
 
-**Paczka serwera Hex:Abyss rekomenduje posiadanie CurseForge do jej poprawnego wgrania ⬎<br>
+**Paczka serwera The Heathermere rekomenduje posiadanie CurseForge do jej poprawnego wgrania ⬎<br>
 Pobierz CurseForge: http://curseforge.bori.graphics**
 
 ## 📘 Poradnik instalacji i aktualizacji
