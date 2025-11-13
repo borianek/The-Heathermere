@@ -52,4 +52,4 @@ Pobierz CurseForge: http://curseforge.bori.graphics**
 Chcesz szybko i bezproblemowo **zainstalować** lub **zaktualizować** modpack?  
 Skorzystaj z naszego szczegółowego przewodnika:
 
-👉 [Przejdź do poradnika instalacji i aktualizacji](https://discord.com/channels/965258849604997170/1266406849301839923)  
+👉 [Przejdź do poradnika instalacji i aktualizacji](https://discord.com/channels/1435335788874174538/1437221385071235264)  
